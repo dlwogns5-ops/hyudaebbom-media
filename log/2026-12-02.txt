@@ -1,0 +1,4 @@
+주제: 겨울에 배터리 남았는데 폰이 갑자기 꺼지는 이유와 추위 속 배터리 관리 — 아이폰·갤럭시 적정 사용 온도 0~35℃(Apple·삼성), 저온에서 배터리 내부저항 일시 증가→전압 하락→잔량 있어도 꺼짐(삼성), 추위로 줄어든 사용 시간은 일시적·온도 회복 시 정상(Apple), 너무 차가우면 충전 안 되거나 중단(Apple), 35℃ 넘는 열은 수명 영구 감소(Apple) → 핫팩·히터로 급히 데우지 않기, 밖에선 외투 안주머니·차 안 방치 금지·절전 모드, 노화 배터리일수록 겨울철 꺼짐(삼성) → 갤럭시 삼성 멤버스>도움받기>휴대전화 진단>배터리 상태 / 아이폰 설정>배터리>배터리 성능 상태, CTA 배터리 교체 vs 새 폰 상담
+출처: Apple 지원 118431 https://support.apple.com/118431 / Apple 배터리 https://www.apple.com/batteries/maximizing-performance/ / 삼성 갤럭시 배터리 https://www.samsung.com/sec/support/galaxy-battery/about-battery / https://www.samsung.com/sec/support/galaxy-battery/care-and-maintenance/ / 삼성전자서비스 https://www.samsungsvc.co.kr/solution/4416696 (웹 검색 결과 요약 기준, 원문 직접 열람은 세션 네트워크 제한으로 불가)
+후킹: 배터리 남았는데 갑자기 꺼짐? 고장 아닐 수도 — 추위에 약한 배터리 겨울철 관리법
+예약: 2026-12-02 10:30 KST
