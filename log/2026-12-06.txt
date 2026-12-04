@@ -2,3 +2,4 @@
 (11/28 택배 스미싱 문자와 구분: 이번엔 '전화' 보이스피싱 중심)
 출처: 삼성전자 뉴스룸 2026-06-16 https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B3%B4%EC%95%88-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%8B%A8%EC%9C%BC%EB%A1%9C-%EA%B3%A0%EB%8F%84%ED%99%94%EC%95%85%EC%84%B1 / 삼성전자 뉴스룸 2025-08-21 https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0-ai%EB%A1%9C-%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1-%EC%8A%A4%ED%8C%B8-%ED%95%9C / 아이뉴스24 2026-09-23 https://www.inews24.com/view/2008688 / Apple 지원 2026-09-14 https://support.apple.com/111106 / Apple 지원(한국) 2026-07-28 https://support.apple.com/ko-kr/126806
 후킹: 작년 보이스피싱 피해 1.2조원 — 폰 설정으로 막기 (이미 내 폰에 있는 기능, 켜져 있는지 확인하세요)
+예약: 2026-12-06 10:00 KST (Metricool id 453413641) (12/05는 다른 릴스 10:30 예약돼 있어 12/06으로)
