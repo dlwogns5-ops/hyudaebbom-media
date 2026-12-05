@@ -1,0 +1,5 @@
+주제: 겨울 해외여행 전 로밍 요금 폭탄 막기 — 요금제 미가입 데이터 종량 0.5KB당 0.275원(1MB 약 560원, SKT·LG U+ 공식, 부가세 포함) / 상한·차단 기준 통신사별: SKT 자동안심 T로밍 데이터 하루 최대 5천원(신청 불필요), LG U+ 하루 최대 5,500원, KT 월 11만원 도달 시 '데이터로밍 안심 차단' 자동(구간별 문자 안내) / 갤럭시 설정>연결>모바일 네트워크>데이터 로밍, 아이폰 설정>셀룰러>셀룰러 데이터 옵션>데이터 로밍 / 자동 업데이트·사진 백업 와이파이에서만 / 로밍 중 전화 수신도 요금 가능 → 메신저 통화
+(jinddobaegi 'eSIM vs 유심'과 구분: 이번엔 로밍 요금 구조·설정 중심. 상한 후 저속/차단 조건은 통신사 확인으로 안내)
+출처: SKT T world 데이터 로밍 https://m.tworld.co.kr/product/roaming/info/data-roaming / 자동안심 T로밍 https://m.tworld.co.kr/product/roaming/info/secure-troaming / LG U+ 로밍 가이드 https://www.lguplus.com/plan/roaming/guide?currentTab=TAB2 / KT 데이터로밍 안심 차단 https://globalroaming.kt.com/product/free/dr10block / KT 로밍 요금 안내 https://m.globalroaming.kt.com/product/free/rfguidance
+(세션 네트워크 제한으로 원문 페이지 직접 열람 불가 — 검색 결과 요약 기준. 게시 전 확인 권장)
+후킹: 로밍 안 하고 그냥 나가면? 요금 이렇게 붙어요 (출국 전 5분이면 끝나는 로밍 체크 5가지)
