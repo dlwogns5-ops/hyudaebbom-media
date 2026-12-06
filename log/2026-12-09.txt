@@ -1,0 +1,5 @@
+주제: 추운 날 폰 배터리 갑자기 꺼짐 — 아이폰·갤럭시 권장 사용 온도 0~35°C(Apple: 매우 추우면 배터리 사용 시간 일시적 감소·꺼질 수 있음, 온도 회복 시 정상, 너무 차가우면 충전 안 되거나 멈춤, 35°C 초과는 수명 영구 감소 / 삼성: 0°C 미만·35°C 초과 장시간 사용·보관 시 성능 저하·전원 꺼짐, 노화 배터리는 겨울철 꺼짐 잦아짐) / 대처: 외투 안주머니·차 안 방치 X·절전 모드, 실온에서 데운 뒤 충전(드라이기·난로 X) / 상태 확인: 삼성 멤버스>도움받기>휴대전화 진단>배터리 상태(정상·약함·나쁨), 아이폰 설정>배터리>배터리 성능 상태
+(11/23 배터리 보호 충전 설정과 구분: 이번엔 '겨울 저온' 중심)
+출처: Apple 지원 118431 https://support.apple.com/118431 / 삼성전자 최적의 배터리 사용환경 https://www.samsung.com/sec/support/galaxy-battery/care-and-maintenance/ / 삼성전자 배터리 알아보기 https://www.samsung.com/sec/support/galaxy-battery/about-battery / 삼성전자서비스 https://www.samsungsvc.co.kr/solution/4416691 , https://www.samsungsvc.co.kr/solution/4386686
+후킹: 배터리 남았는데 추운 날 픽 꺼짐? — 고장 아닐 수도 (원인과 1분 확인법)
+예약: 2026-12-09 10:00 KST
