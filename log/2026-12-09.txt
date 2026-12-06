@@ -1,3 +1,4 @@
 주제: 휴대폰 보험(분실·파손) 가입 기한과 보상 함정 — SKT 개통일 포함 61일 이내(지나면 새 폰도 '중고파손보험'만, 개통 다음날부터는 파손 여부 확인/비대면), KT 슈퍼안심 개통 후 30일 이내(중고 상품은 30일 뒤부터) / 함정① 자기부담금 공제(금감원 예: 손해액 30%, KT 일부 25%·최소 3만원) ②공식 수리센터 수리만 보상(사설 수리 시 미보상) ③분실 보상은 동종·동급 모델, KT 현금·업그레이드 불가·전손 보상 후 계약 소멸 / 개통 전 체크: 가입 기한·자기부담금·보상 횟수·재가입(KT 해지 후 재가입 원칙적 불가), 여행자보험 중복 보상 불가
 출처: T world FAQ https://m.tworld.co.kr/customer/faq/view?faq_Id=1606010772 / KT 이동통신단말기보험 안내 https://product.kt.com/static/prodetail/1604/web/itemAccordion/html/accordion_20260811151352.html / KT Shop 슈퍼안심 https://shop.kt.com/content/insurance/pc/iphone.html / 금감원 유의사항 2025-02-17(KDI) https://eiec.kdi.re.kr/policy/materialView.do?num=263292 / 인더스트리뉴스 2025-02-17 https://www.industrynews.co.kr/news/articleView.html?idxno=60256
 후킹: 폰 보험, '나중에 들지' 하면 늦어요 (가입 기한이 정해져 있고, 들어 둬도 전액 보상은 아니에요)
+예약: 2026-12-09 10:00 KST (Metricool id 455924317, 12/06·12/07·12/08은 다른 릴스 예약돼 있어 12/09로)
