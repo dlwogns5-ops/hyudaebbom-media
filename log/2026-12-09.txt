@@ -2,4 +2,4 @@
 (11/23 배터리 보호 충전 설정과 구분: 이번엔 '겨울 저온' 중심)
 출처: Apple 지원 118431 https://support.apple.com/118431 / 삼성전자 최적의 배터리 사용환경 https://www.samsung.com/sec/support/galaxy-battery/care-and-maintenance/ / 삼성전자 배터리 알아보기 https://www.samsung.com/sec/support/galaxy-battery/about-battery / 삼성전자서비스 https://www.samsungsvc.co.kr/solution/4416691 , https://www.samsungsvc.co.kr/solution/4386686
 후킹: 배터리 남았는데 추운 날 픽 꺼짐? — 고장 아닐 수도 (원인과 1분 확인법)
-예약: 2026-12-09 10:00 KST
+예약: 2026-12-09 10:00 KST (Metricool id 455923844)
