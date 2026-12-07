@@ -1,0 +1,5 @@
+주제: 중고폰 팔기 전 초기화 순서 — ①백업(아이폰 iCloud·컴퓨터 / 갤럭시 Smart Switch, 메신저 대화 별도 백업) ②계정 정리(아이폰 Apple Watch 페어링 해제·iCloud·App Store 로그아웃·iMessage 해제 / 갤럭시 구글·삼성 계정 로그아웃, 삼성 계정 로그아웃 시 클라우드·내 디바이스 찾기 데이터 정리되니 백업 후) ③계정 남으면 초기화 후 이전 계정 비밀번호 요구(활성화 잠금·FRP) ④설정 메뉴에서 전체 초기화(아이폰 설정>일반>전송 또는 iPhone 재설정>모든 콘텐츠 및 설정 지우기, eSIM 함께 지우기 / 갤럭시 설정>일반 관리>초기화>디바이스 전체 초기화, 강제 초기화보다 설정 메뉴) ⑤유심·메모리카드 제거, 첫 설정 화면 확인
+출처: Apple 지원 109511(HT201351) https://support.apple.com/109511 / Apple 지원(한국) HT2110 https://support.apple.com/ko-kr/HT2110 / Samsung 지원 https://www.samsung.com/sa_en/support/mobile-devices/how-do-i-delete-all-of-my-personal-information-from-my-device/ / Samsung Trade-In 약관 https://www.samsung.com/us/trade-in/terms-and-conditions/ / 삼성 멤버스 커뮤니티(삼성 계정 담당자 답변)
+참고: 이번 세션 네트워크에서 support.apple.com·samsung.com 직접 열람이 막혀 검색 결과 요약 기준으로 작성
+후킹: 폰 팔기 전, '초기화'만 하면 끝일까요? (순서 틀리면 내 정보가 남거나 새 주인 폰이 잠길 수 있어요)
+예약: 2026-12-10 10:00 KST (Metricool id 457015861, 12/07~12/09는 다른 릴스 예약돼 있어 12/10으로)
