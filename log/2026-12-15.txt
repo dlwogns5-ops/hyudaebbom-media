@@ -1,0 +1,4 @@
+주제: 아이 첫 스마트폰 주기 전 설정(겨울방학·졸업/입학 시즌) — 안드로이드: 구글 Family Link(앱 승인·차단, 하루 사용 시간·다운타임, 아이폰·아이패드는 감독 불가) / 아이폰: 13세 미만 자녀 계정 필수(웹 콘텐츠 필터·앱 제한 기본 켜짐), 설정>스크린 타임>가족>자녀 이름>다운타임·앱 시간 제한 / 통신사: 만 19세 미만 회선 유해정보 차단 앱(SKT 'T 청소년유해차단' 무료, 자녀 임의 해지 불가) / 사이버안심존(방송통신이용자보호협회 공익 앱, 통신사 무관 무료, 부모용·자녀용)
+출처: Google Family Link 도움말 https://support.google.com/families/answer/7101025 / Apple Newsroom 2025-06 https://www.apple.com/newsroom/2025/06/apple-expands-tools-to-help-parents-protect-kids-and-teens-online / Apple 지원 108784 https://support.apple.com/ko-kr/108784 / T world 청소년안심서비스 https://m.tworld.co.kr/product/callplan?prod_id=NA00003496 / 사이버안심존 앱스토어 https://apps.apple.com/kr/app/id6670604321 / 경향신문 2021-03-02 https://www.khan.co.kr/article/202103021200001
+후킹: 아이 첫 스마트폰, 그냥 주면 안 돼요 (주기 전 10분, 이것부터 켜세요)
+사용한 클립: phone_place_4s.mp4 0.2~3.6초(①후킹)
