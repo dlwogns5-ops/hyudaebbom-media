@@ -2,3 +2,4 @@
 후킹: 약정 1년째 해지, 위약금 제일 커요 (선택약정 24개월이라면 꼭 보세요)
 출처: https://m.tworld.co.kr/product/callplan/NA00004430 (SKT 산정식) / https://www.lguplus.com/benefit-uplus/price-discount/B400000003 (LGU+ 산정식·12+12·반환금 발생 사유) / https://www.newsis.com/view/NISX20241002_0002906370 (과기정통부 자료 10만원 예시) / https://www.ddaily.co.kr/page/view/2024100211044546337 / https://www.korea.kr/briefing/pressReleaseView.do?newsId=156455184 (방통위: 통신사 앱·홈페이지에서 확인)
 사용한 클립: phone_place_4s.mp4 0.2~3.6초(①후킹, 폰 내려놓기) / unbox_topdown_62s.mp4 32.0~35.4초(⑦'해지·기기변경 전엔 반환금부터 조회', 손으로 구성품 정리) — IMEI·바코드 노출 없음
+예약: 2026-12-17 10:00 (Asia/Seoul) — 12/16은 같은 시각 다른 실행이 소액결제 차단 릴스를 먼저 예약해 12/17로 옮김

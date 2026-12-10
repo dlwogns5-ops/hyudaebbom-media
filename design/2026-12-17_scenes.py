@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
-OUT=os.environ.get('OUT','/tmp/r16'); os.makedirs(OUT,exist_ok=True)
+OUT=os.environ.get('OUT','/tmp/r17'); os.makedirs(OUT,exist_ok=True)
 W,H=1080,1920
 B='/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'; R='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'; M='/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc'
 f=lambda p,s: ImageFont.truetype(p,s,index=1)
@@ -94,7 +94,7 @@ def overlay(path,lines,sub=None,top=230):
     if sub: y=ctext(d,y+30,sub,f(R,54),(240,232,244),16)
     print(path,'text bottom',y); im.save(path)
 
-# ===== 2026-12-16 선택약정 할인반환금: 약정 1년째 해지가 가장 큼 (실사: phone_place 0.2~3.6 / unbox 32.0~35.4) =====
+# ===== 2026-12-17 선택약정 할인반환금: 약정 1년째 해지가 가장 큼 (실사: phone_place 0.2~3.6 / unbox 32.0~35.4) =====
 overlay(OUT+'/o0.png',[[("약정 ",WHITE),("1년째",YEL),(" 해지,",WHITE)],[("위약금 ",WHITE),("제일 커요",YEL)]],"선택약정 24개월이라면 꼭 보세요")
 overlay(OUT+'/o6.png',[[("해지·기기변경 전엔",WHITE)],[("반환금부터 ",WHITE),("조회",YEL)]],"통신사 앱·고객센터에서 확인돼요")
 cards={}
