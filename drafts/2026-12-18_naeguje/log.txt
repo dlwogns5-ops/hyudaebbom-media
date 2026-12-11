@@ -3,4 +3,4 @@
 출처: https://zdnet.co.kr/view/?no=20261201112728 (12/3 시행·대포폰 고지 의무) / https://www.koit.co.kr/news/articleView.html?idxno=210194 / https://www.etoday.co.kr/news/view/2223669 (금감원 주의보: 사례·처벌 수위) / https://view.asiae.co.kr/article/2025120814443861145 (100만원 제안·1년/5천만원) / https://www.etoday.co.kr/news/view/2491197 (사기방조 법률 해설·1332) / https://www.samsungfire.com/download/consumer/ca_d85.pdf (금감원 소비자경보 2025-2호 대응요령)
 사용한 클립: unbox_topdown_62s.mp4 18.6~22.0초(①후킹, 폰 옆 박스 정리·폰 집기) / 11.0~14.4초(⑦'개통해 주면 돈 무조건 거절', 박스 뒷면 — 규격 문구·작은 QR만 보이고 IMEI·바코드 숫자 없음). 22.2초부터 박스 라벨이 나와서 22.0초에서 끊음
 참고: 12/16 소액결제 릴스는 저장소 log 없이 예약됨(첫 장면 unbox 폰 만지는 구간)
-예약: 2026-12-18 10:00 (Asia/Seoul) — 12/11~12/17 모두 예약돼 있어 가장 가까운 빈 날 12/18
+예약: 안 함 — 같은 시각 다른 실행이 12/18 10:00에 통신사 멤버십 포인트 릴스를 먼저 예약해 7일치(12/11~12/18)가 모두 참. 초안으로만 보관
