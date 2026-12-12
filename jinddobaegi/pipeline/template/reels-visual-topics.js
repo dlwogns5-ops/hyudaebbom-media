@@ -589,3 +589,63 @@ Object.assign(window.RV_TOPICS, {
     {kind: 'check', title: '겨울 배터리\n체크', items: ['외투 안쪽에 보관', '차 안에 두지 않기', '충전은 실내에서', '보조배터리 챙기기'], sub: '📌 부모님께도 꼭 공유해 주세요'},
     CTA]}
 });
+
+// 주간 릴스 12-21 ~ 12-27 (기존 주제와 겹치지 않게)
+Object.assign(window.RV_TOPICS, {
+  photorestore: {scenes: [
+    {kind: 'hook', tag: '🗑 사진 실수로 지웠다면?', title: '지운 사진\n30일 안엔 살린다', left: {label: '모르면', screen: '영영\n사라진 줄'}, right: {label: '휴지통 확인', screen: '30일 안\n복구', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '사진 앱\n최근 삭제된 항목', screen: '사진 › 기타', rows: [['최근 삭제', '앨범', 'teal'], ['Face ID', '잠금 해제', 'amber'], ['사진 선택', '누르기', 'teal'], ['복구', '누르기', 'teal']], note: '🍎 30일이 지나면 영구 삭제돼요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '갤러리 앱\n휴지통', screen: '갤러리 › ≡ 메뉴', rows: [['휴지통', '선택', 'teal'], ['사진', '길게 누르기', 'amber'], ['여러 장', '모두 선택', 'teal'], ['복원', '누르기', 'teal']], note: '🌌 휴지통도 30일 보관 후 삭제돼요'},
+    {kind: 'stat', tag: '③ 이것만 조심', title: '휴지통 비우기\n조심하세요', from: '휴지통까지 바로 비우기', strike: true, to: '30일 안에 한 번 더 확인', caption: '※ 휴지통에서 지우면 되돌릴 수 없어요'},
+    {kind: 'compare', title: '이럴 때 확인', cols: [['😱 이럴 때', ['실수로 삭제', '정리하다 같이 삭제', '아이가 지웠을 때']], ['✅ 이렇게', ['휴지통 먼저 확인', '30일 안에 복원', '중요 사진은 백업']]]},
+    {kind: 'check', title: '지운 사진\n체크', items: ['최근 삭제·휴지통 확인', '30일 안에 복원', '휴지통 바로 비우지 않기', '중요 사진은 백업'], sub: '📌 저장해두고 급할 때 꺼내보세요'},
+    CTA]},
+  bigtext: {scenes: [
+    {kind: 'hook', tag: '👀 글씨가 잘 안 보이면', title: '폰 글씨\n크게 키우는 법', left: {label: '작은 글씨', screen: '눈 찡그리고\n확대'}, right: {label: '크게 설정', screen: '한눈에\n잘 보임', top: '부모님'}},
+    {kind: 'phone', tag: '① 아이폰', title: '손쉬운 사용 ›\n디스플레이 및 텍스트', screen: '설정 › 손쉬운 사용', rows: [['텍스트 크기', '더 크게', 'teal'], ['더 큰 텍스트', '켜기', 'teal'], ['볼드체', '켜기', 'amber'], ['슬라이더', '조절', 'teal']], note: '🍎 제어 센터에 텍스트 크기 버튼도 추가 가능'},
+    {kind: 'phone', tag: '② 갤럭시', title: '디스플레이 ›\n글자 크기와 스타일', screen: '설정 › 디스플레이', rows: [['글자 크기', '슬라이더', 'teal'], ['굵은 글꼴', '켜기', 'teal'], ['글꼴 스타일', '선택', 'amber'], ['미리보기', '확인', 'teal']], note: '🔍 기종·버전마다 메뉴 이름이 조금 달라요'},
+    {kind: 'stat', tag: '③ 앱마다 따로', title: '이 앱만\n크게 보고 싶다면', from: '전체 글씨 다 키우기', strike: true, to: '제어 센터에서 앱별 조절', caption: '※ 아이폰 기준, 제어 센터에 버튼 추가 필요'},
+    {kind: 'compare', title: '이런 분께 추천', cols: [['👵 부모님', ['문자 글씨 크게', '카톡 읽기 편하게', '굵은 글꼴 켜기']], ['🙋 나도', ['밤에 눈 피로할 때', '작은 화면 폰', '돋보기 대신']]]},
+    {kind: 'check', title: '큰 글씨\n체크', items: ['글자 크기 키우기', '굵은 글꼴 켜기', '앱별 크기 조절', '부모님 폰도 설정'], sub: '📌 부모님께도 꼭 공유해 주세요'},
+    CTA]},
+  schedmsg: {scenes: [
+    {kind: 'hook', tag: '⏰ 깜빡하기 전에', title: '문자\n예약해서 보내기', left: {label: '깜빡하면', screen: '생일 축하\n놓침'}, right: {label: '예약 전송', screen: '정한 시간에\n자동 발송', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 갤럭시', title: '삼성 메시지\n메시지 예약', screen: '메시지 › 대화창', rows: [['입력창 >', '누르기', 'teal'], ['＋ 버튼', '누르기', 'teal'], ['메시지 예약', '선택', 'amber'], ['날짜·시간', '정해 전송', 'teal']], note: '🌌 시계 아이콘을 누르면 수정·삭제 가능'},
+    {kind: 'phone', tag: '② 아이폰', title: '메시지 앱\n나중에 보내기', screen: '메시지 › ＋', rows: [['＋ 버튼', '누르기', 'teal'], ['나중에 보내기', '선택', 'teal'], ['날짜·시간', '최대 14일', 'amber'], ['파란 화살표', '예약', 'teal']], note: '🍎 iOS 18 이상 · iMessage에서만 가능'},
+    {kind: 'stat', tag: '③ 이럴 때 좋아요', title: '밤늦은 문자\n아침에 도착', from: '밤늦게 보내서 깨우기', strike: true, to: '아침 시간으로 예약 전송', caption: '※ 아이폰은 일반 문자(SMS) 말고 iMessage만'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['🎂 기념일', ['생일 축하', '새해 인사', '기념일 메시지']], ['💼 일상', ['출근 전 연락', '약속 리마인드', '늦은 밤 업무 문자']]]},
+    {kind: 'check', title: '예약 문자\n체크', items: ['갤럭시 메시지 예약', '아이폰 나중에 보내기', '시간 한 번 더 확인', '새해 인사 미리 예약'], sub: '📌 저장해두고 새해 인사 예약해 보세요'},
+    CTA]},
+  stolenprot: {scenes: [
+    {kind: 'hook', tag: '🛡 폰을 도둑맞아도', title: '아이폰\n도난당한 기기 보호', left: {label: '끄면', screen: '암호만 알면\n다 바뀜'}, right: {label: '켜면', screen: 'Face ID\n한 번 더', top: '보안'}},
+    {kind: 'phone', tag: '① 켜는 법', title: 'Face ID 및 암호 ›\n도난당한 기기 보호', screen: 'Face ID 및 암호', rows: [['암호 입력', '들어가기', 'teal'], ['아래로', '스크롤', 'teal'], ['기기 보호', '켜기', 'amber'], ['집·회사', '밖에서 작동', 'teal']], note: '🍎 iOS 17.3 이상에서 사용할 수 있어요'},
+    {kind: 'phone', tag: '② 달라지는 점', title: '익숙한 장소 밖에선\n이렇게 바뀌어요', screen: '보호되는 작업', rows: [['암호 보기', 'Face ID', 'teal'], ['초기화', 'Face ID', 'teal'], ['계정 암호 변경', '지연', 'red'], ['나의 찾기 끄기', '지연', 'red']], note: '⏳ 1시간 보안 지연 후 Face ID 한 번 더'},
+    {kind: 'stat', tag: '③ 왜 필요할까?', title: '암호 훔쳐봐도\n못 바꾸게', from: '암호만 알면 계정까지 변경', strike: true, to: 'Face ID 없이는 못 바꿔요', caption: '※ 집·회사 등 익숙한 장소에선 지연 없음'},
+    {kind: 'compare', title: '끄면 vs 켜면', cols: [['🔓 끄면', ['암호로 초기화', '암호로 계정 변경', '저장 암호 열람']], ['🔐 켜면', ['Face ID 필요', '1시간 보안 지연', '도난 피해 줄이기']]]},
+    {kind: 'check', title: '도난 보호\n체크', items: ['iOS 17.3 이상 확인', 'Face ID 및 암호', '도난당한 기기 보호 켜기', '부모님 아이폰도 설정'], sub: '📌 저장해두고 지금 켜보세요'},
+    CTA]},
+  airdrop: {scenes: [
+    {kind: 'hook', tag: '📲 모르는 사진이 떴다면?', title: '에어드롭\n수신 설정 바꾸기', left: {label: '모든 사람', screen: '낯선 사람\n사진 수신'}, right: {label: '연락처만', screen: '아는 사람만\n받기', top: '보안'}},
+    {kind: 'phone', tag: '① 설정 경로', title: '설정 › 일반 ›\nAirDrop', screen: '설정 › 일반', rows: [['AirDrop', '누르기', 'teal'], ['연락처만', '선택', 'teal'], ['수신 끔', '선택 가능', 'amber'], ['제어 센터', '길게', 'teal']], note: '🍎 제어 센터 연결 버튼을 길게 눌러도 돼요'},
+    {kind: 'phone', tag: '② 옵션 3가지', title: '세 가지 옵션\n뭐가 다를까?', screen: 'AirDrop 수신', rows: [['수신 끔', '안 받기', 'teal'], ['연락처만', '아는 사람', 'teal'], ['모든 사람', '10분만', 'amber'], ['10분 후', '자동 복귀', 'teal']], note: '⏱ 10분 뒤엔 연락처만으로 돌아가요'},
+    {kind: 'stat', tag: '③ 낯선 요청', title: '모르는 사람 파일\n받지 마세요', from: '궁금해서 그냥 수락', strike: true, to: '모르는 요청은 거절', caption: '※ 지하철·카페 등 사람 많은 곳 주의'},
+    {kind: 'compare', title: '언제 뭘 쓸까?', cols: [['👥 연락처만', ['평소 기본으로', '가족·친구끼리', '안심 설정']], ['⏱ 모든 사람 10분', ['처음 보는 사람', '잠깐만 열기', '10분 뒤 자동 복귀']]]},
+    {kind: 'check', title: '에어드롭\n체크', items: ['수신은 연락처만', '모르는 요청 거절', '모든 사람은 잠깐만', '아이 폰도 확인'], sub: '📌 가족에게도 공유해 주세요'},
+    CTA]},
+  telrefund: {scenes: [
+    {kind: 'hook', tag: '💰 해지한 통신사에 남은 돈?', title: '통신 미환급액\n조회하는 법', left: {label: '모르면', screen: '그대로\n잠자는 돈'}, right: {label: '조회하면', screen: '내 계좌로\n환급 신청', top: '통신비'}},
+    {kind: 'phone', tag: '① 조회 경로', title: '스마트초이스\n통신 미환급액 조회', screen: '스마트초이스', rows: [['환급/혜택', '메뉴', 'teal'], ['미환급액', '조회', 'teal'], ['통신사', '선택', 'amber'], ['본인 정보', '입력', 'teal']], note: '🔍 알뜰폰은 쓰던 통신망을 선택해 조회'},
+    {kind: 'phone', tag: '② 왜 생길까?', title: '해지할 때\n남는 돈', screen: '미환급액 종류', rows: [['과오납', '요금', 'teal'], ['보증금', '미수령', 'teal'], ['할부보증', '보험료', 'amber'], ['번호이동', '해지 포함', 'teal']], note: '📱 해지 후 정산하고 남은 금액이에요'},
+    {kind: 'stat', tag: '③ 환급 받기', title: '본인 명의\n계좌로만', from: '아무 계좌나 입력', strike: true, to: '본인 명의 계좌로 신청', caption: '※ 미납금이 있으면 빼고 환급돼요'},
+    {kind: 'compare', title: '조회 전 체크', cols: [['📋 준비', ['휴대폰 번호', '본인 명의 계좌', '예전 통신사']], ['⚠️ 주의', ['문자 링크 누르지 않기', '공식 사이트만 이용', '다르면 통신사 문의']]]},
+    {kind: 'check', title: '미환급액\n체크', items: ['스마트초이스 접속', '통신 미환급액 조회', '본인 계좌로 신청', '부모님 명의도 확인'], sub: '📌 부모님께도 꼭 공유해 주세요'},
+    CTA]},
+  autolock: {scenes: [
+    {kind: 'hook', tag: '🔒 화면 꺼짐 시간 몇 분?', title: '화면 자동 꺼짐\n시간 바꾸기', left: {label: '너무 길면', screen: '배터리 닳고\n보안 걱정'}, right: {label: '알맞게', screen: '편하고\n안전하게', top: '설정'}},
+    {kind: 'phone', tag: '① 아이폰', title: '디스플레이 및 밝기 ›\n자동 잠금', screen: '설정 › 디스플레이', rows: [['자동 잠금', '선택', 'teal'], ['기본', '1분', 'teal'], ['2~5분', '선택 가능', 'amber'], ['안 함', '잠깐만', 'red']], note: '🍎 "안 함"은 잠깐 쓰고 다시 바꾸세요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '디스플레이 ›\n화면 자동 꺼짐 시간', screen: '설정 › 디스플레이', rows: [['자동 꺼짐', '시간 선택', 'teal'], ['최소', '15초', 'teal'], ['최대', '10분', 'amber'], ['짧을수록', '절약', 'teal']], note: '🔍 기종·버전마다 메뉴 이름이 조금 달라요'},
+    {kind: 'stat', tag: '③ 추천', title: '짧게 할수록\n더 안전', from: '"안 함"으로 계속 켜두기', strike: true, to: '30초~1분으로 짧게', caption: '※ 폰 두고 자리 비울 때 특히 중요'},
+    {kind: 'compare', title: '상황별 추천', cols: [['⏱ 짧게', ['밖에서 쓸 때', '배터리 아낄 때', '보안이 중요할 때']], ['⏳ 길게', ['레시피 보며 요리', '긴 글 읽을 때', '잠깐만 바꾸기']]]},
+    {kind: 'check', title: '자동 잠금\n체크', items: ['꺼짐 시간 확인', '30초~1분 추천', '"안 함"은 잠깐만', '부모님 폰도 확인'], sub: '📌 저장해두고 지금 바꿔보세요'},
+    CTA]}
+});
