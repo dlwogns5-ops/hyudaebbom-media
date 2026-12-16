@@ -1,0 +1,6 @@
+주제: 연말 해외여행 로밍 요금 폭탄 막기 — 국내 무제한 요금제는 해외에 그대로 적용 안 됨(별도 로밍요금) / 출국 전 폰에서 데이터 로밍 끄기(갤럭시: 설정>연결>모바일 네트워크>데이터 로밍, 아이폰: 설정>셀룰러>셀룰러 데이터 옵션>데이터 로밍) / 통신사 '데이터 로밍 차단' 부가서비스(방통위: 무료 신청, SKT 로밍완전차단 무료) / 차단 안 하면 앱 자동 업데이트·SNS 메시지 수신으로 요금(방통위) / 이건 몰랐죠: 해외에서 전화 받아도 로밍 수신 요금(SKT 안내) / 데이터 쓸 거면 로밍 요금제·여행용 eSIM(이때는 해당 회선 데이터 로밍 켜야 함 — 캡션에만)
+후킹: "무제한 요금제, 해외선 다른 얘기예요" (실사 위 오버레이)
+출처: 삼성 지원(데이터 로밍 경로) https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device / SKT 로밍완전차단 https://troaming.tworld.co.kr/web/product/callplan/NA00008632 / SKT T로밍 음성수발신차단 https://m.tworld.co.kr/product/callplan?prod_id=NA00005139 / SKT 로밍 FAQ https://m.tworld.co.kr/customer/faq/do-like-this?id=B00046 / 방통위 '스마트폰 이용자 해외여행 시 요금피해 주의' https://www.kmcc.go.kr/download.do?fileSeq=37603 / 방통위 데이터로밍 요금폭탄 민원예보 https://www.kmcc.go.kr/download.do?fileSeq=31072
+참고: tworld·kmcc 페이지는 이 세션 네트워크에서 직접 열리지 않아 검색 결과 발췌로 확인. 통신사별 상한액(월 10만원 등)은 출처가 엇갈려 쓰지 않음
+사용한 클립: unbox_topdown_62s.mp4 45.0~48.4초(①후킹, 폰 만지기) / 28.0~31.4초(⑦'로밍 요금제·eSIM', 필름 떼기) — IMEI·바코드 노출 없음. 12/20~12/23 릴스는 저장소 기록이 없어 사용 구간 확인 못 함
+예약: 2026-12-24 10:00 (Asia/Seoul) — 12/16~12/23 10:00 모두 예약돼 있어 다음 빈 날
