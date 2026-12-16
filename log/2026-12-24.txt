@@ -3,4 +3,4 @@
 출처: 삼성 지원(데이터 로밍 경로) https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device / SKT 로밍완전차단 https://troaming.tworld.co.kr/web/product/callplan/NA00008632 / SKT T로밍 음성수발신차단 https://m.tworld.co.kr/product/callplan?prod_id=NA00005139 / SKT 로밍 FAQ https://m.tworld.co.kr/customer/faq/do-like-this?id=B00046 / 방통위 '스마트폰 이용자 해외여행 시 요금피해 주의' https://www.kmcc.go.kr/download.do?fileSeq=37603 / 방통위 데이터로밍 요금폭탄 민원예보 https://www.kmcc.go.kr/download.do?fileSeq=31072
 참고: tworld·kmcc 페이지는 이 세션 네트워크에서 직접 열리지 않아 검색 결과 발췌로 확인. 통신사별 상한액(월 10만원 등)은 출처가 엇갈려 쓰지 않음
 사용한 클립: unbox_topdown_62s.mp4 45.0~48.4초(①후킹, 폰 만지기) / 28.0~31.4초(⑦'로밍 요금제·eSIM', 필름 떼기) — IMEI·바코드 노출 없음. 12/20~12/23 릴스는 저장소 기록이 없어 사용 구간 확인 못 함
-예약: 2026-12-24 10:00 (Asia/Seoul) — 12/16~12/23 10:00 모두 예약돼 있어 다음 빈 날
+예약: 2026-12-24 10:00 (Asia/Seoul, Metricool id 470387067, PENDING) — 12/16~12/23 10:00 모두 예약돼 있어 다음 빈 날
