@@ -649,3 +649,63 @@ Object.assign(window.RV_TOPICS, {
     {kind: 'check', title: '자동 잠금\n체크', items: ['꺼짐 시간 확인', '30초~1분 추천', '"안 함"은 잠깐만', '부모님 폰도 확인'], sub: '📌 저장해두고 지금 바꿔보세요'},
     CTA]}
 });
+
+// 주간 릴스 12-28 ~ 01-03 (기존 주제와 겹치지 않게)
+Object.assign(window.RV_TOPICS, {
+  livetext: {scenes: [
+    {kind: 'hook', tag: '📝 사진 속 글자, 다시 치세요?', title: '사진 속 글자\n바로 복사하기', left: {label: '모르면', screen: '보면서\n한 글자씩'}, right: {label: '알면', screen: '꾹 눌러\n바로 복사', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '사진 앱\n라이브 텍스트', screen: '사진 앱 › 사진', rows: [['글자', '길게 누르기', 'teal'], ['범위', '조절', 'teal'], ['텍스트 버튼', '누르기', 'amber'], ['복사', '누르기', 'teal']], note: '🍎 iOS 15 이상에서 사용 가능'},
+    {kind: 'phone', tag: '② 갤럭시', title: '갤러리 앱\nT 버튼', screen: '갤러리 › 사진', rows: [['오른쪽 아래', 'T 버튼', 'amber'], ['글자 강조', '자동', 'teal'], ['전체·일부', '선택', 'teal'], ['복사', '붙여넣기', 'teal']], note: '🌌 기종마다 지원 여부 달라요'},
+    {kind: 'stat', tag: '③ 이렇게 써요', title: '계좌번호·주소\n오타 없이', from: '보면서 직접 입력하기', strike: true, to: '꾹 눌러 복사·붙여넣기', caption: '※ 붙여넣은 뒤 한 번 더 확인하세요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['📸 사진에서', ['계좌번호', '와이파이 비번', '명함 연락처']], ['📄 문서에서', ['안내문 주소', '영수증 내용', '메모 옮기기']]]},
+    {kind: 'check', title: '글자 복사\n체크', items: ['아이폰 텍스트 버튼', '갤럭시 T 버튼', '길게 눌러 범위 조절', '붙여넣고 다시 확인'], sub: '📌 저장해두고 바로 써보세요'},
+    CTA]},
+  cutout: {scenes: [
+    {kind: 'hook', tag: '✂️ 앱 없이 누끼 따기', title: '사진 배경\n지우는 법', left: {label: '모르면', screen: '편집 앱\n따로 설치'}, right: {label: '알면', screen: '꾹 눌러\n피사체만', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '사진 앱\n피사체 길게 누르기', screen: '사진 앱 › 사진', rows: [['피사체', '길게 누르기', 'teal'], ['흰 테두리', '나타남', 'amber'], ['손 떼기', '메뉴 열림', 'teal'], ['복사·공유', '선택', 'teal']], note: '🍎 iOS 16 이상 · 스티커로 추가도 가능'},
+    {kind: 'phone', tag: '② 갤럭시', title: '갤러리 앱\n피사체 길게 누르기', screen: '갤러리 › 사진', rows: [['피사체', '길게 누르기', 'teal'], ['테두리', '자동 인식', 'amber'], ['이미지 저장', '누르기', 'teal'], ['복사·공유', '선택', 'teal']], note: '🌌 One UI 5.0 이상 지원 기종'},
+    {kind: 'stat', tag: '③ 저장하면', title: '배경 없는\n이미지로 저장', from: '편집 앱 깔고 하나하나 지우기', strike: true, to: '꾹 눌러서 피사체만 쏙', caption: '※ 피사체가 뚜렷할수록 잘 분리돼요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['🐶 일상', ['반려동물 스티커', '아이 사진 꾸미기', '카톡 프사']], ['🛍 판매', ['중고거래 사진', '상품 사진 정리', '문서 첨부']]]},
+    {kind: 'check', title: '누끼 따기\n체크', items: ['피사체 길게 누르기', '테두리 확인', '복사·저장·공유', '뚜렷한 사진일수록 좋아요'], sub: '📌 저장해두고 바로 써보세요'},
+    CTA]},
+  wifipw: {scenes: [
+    {kind: 'hook', tag: '📶 와이파이 비번 뭐였지?', title: '와이파이 비번\n확인·공유하기', left: {label: '모르면', screen: '공유기 밑\n스티커 찾기'}, right: {label: '알면', screen: '폰에서\n바로 확인', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '설정 › Wi-Fi ›\nⓘ 버튼', screen: '설정 › Wi-Fi', rows: [['연결된 망', 'ⓘ 누르기', 'teal'], ['암호', '누르기', 'teal'], ['Face ID', '인증', 'amber'], ['비밀번호', '복사', 'teal']], note: '🍎 iOS 16 이상에서 가능'},
+    {kind: 'phone', tag: '② 갤럭시', title: '연결 › Wi-Fi ›\n톱니바퀴', screen: '설정 › 연결', rows: [['Wi-Fi', '누르기', 'teal'], ['연결된 망', '톱니바퀴', 'teal'], ['QR 코드', '누르기', 'amber'], ['상대방', '스캔', 'teal']], note: '🌌 QR로 비번 입력 없이 바로 연결'},
+    {kind: 'stat', tag: '③ 손님이 오면', title: '비번 불러주지\n말고 QR로', from: '긴 비밀번호 불러주기', strike: true, to: 'QR 코드 보여주고 연결', caption: '※ 아는 사람에게만 공유하세요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['🏠 집에서', ['손님 와이파이', '새 폰 연결', '부모님 폰 연결']], ['💼 밖에서', ['매장 와이파이', '노트북 연결', '태블릿 연결']]]},
+    {kind: 'check', title: '와이파이\n체크', items: ['아이폰 ⓘ › 암호', '갤럭시 톱니 › QR', '아는 사람에게만', '새 폰도 바로 연결'], sub: '📌 저장해두고 필요할 때 꺼내보세요'},
+    CTA]},
+  flashlight: {scenes: [
+    {kind: 'hook', tag: '🔦 손전등 너무 눈부시죠?', title: '손전등\n밝기 조절하기', left: {label: '모르면', screen: '늘 최대\n눈부심'}, right: {label: '알면', screen: '은은하게\n딱 알맞게', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '제어 센터 ›\n손전등 길게', screen: '제어 센터', rows: [['제어 센터', '열기', 'teal'], ['손전등', '길게 누르기', 'amber'], ['막대', '위아래로', 'teal'], ['밝기', '선택', 'teal']], note: '🍎 Pro 기종은 빛 폭도 조절'},
+    {kind: 'phone', tag: '② 갤럭시', title: '빠른 설정 ›\n손전등 길게', screen: '빠른 설정 패널', rows: [['상단바', '두 번 내리기', 'teal'], ['손전등', '길게 누르기', 'amber'], ['밝기', '1~5단계', 'teal'], ['완료', '누르기', 'teal']], note: '🌌 삼성전자서비스 안내: 5단계 조절'},
+    {kind: 'stat', tag: '③ 밤에 쓸 때', title: '자는 가족\n깨우지 않게', from: '최대 밝기로 확 켜기', strike: true, to: '낮은 단계로 은은하게', caption: '※ 기종·버전마다 메뉴가 조금 달라요'},
+    {kind: 'compare', title: '상황별 추천', cols: [['🌙 낮게', ['밤에 화장실', '아이 재울 때', '영화관·공연장']], ['☀️ 높게', ['정전됐을 때', '어두운 주차장', '물건 찾을 때']]]},
+    {kind: 'check', title: '손전등\n체크', items: ['아이콘 길게 누르기', '밝기 단계 조절', '밤엔 낮게', '부모님 폰도 알려드리기'], sub: '📌 저장해두고 오늘 밤 써보세요'},
+    CTA]},
+  bgsound: {scenes: [
+    {kind: 'hook', tag: '🌧 잠 안 올 때 빗소리', title: '아이폰\n배경 사운드', left: {label: '모르면', screen: '앱 찾아서\n따로 설치'}, right: {label: '알면', screen: '아이폰에\n이미 있음', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 켜는 법', title: '손쉬운 사용 ›\n오디오/시각 효과', screen: '설정 › 손쉬운 사용', rows: [['오디오/시각', '누르기', 'teal'], ['배경 사운드', '켜기', 'amber'], ['사운드', '고르기', 'teal'], ['음량', '조절', 'teal']], note: '🍎 iOS 15 이상에서 쓸 수 있어요'},
+    {kind: 'phone', tag: '② 사운드 종류', title: '6가지 소리\n골라 듣기', screen: '배경 사운드', rows: [['바다', '파도 소리', 'teal'], ['비', '빗소리', 'teal'], ['시냇물', '물소리', 'teal'], ['소음', '3가지', 'amber']], note: '🎧 균형 있는·밝은·어두운 소음'},
+    {kind: 'stat', tag: '③ 더 편하게', title: '제어 센터에\n버튼 추가', from: '매번 설정 들어가기', strike: true, to: '제어 센터에서 바로 켜기', caption: '※ 처음 고를 때 소리 파일을 내려받아요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['😴 쉴 때', ['잠들기 전', '낮잠 잘 때', '조용한 밤']], ['📚 집중할 때', ['공부할 때', '카페 소음 가리기', '일할 때']]]},
+    {kind: 'check', title: '배경 사운드\n체크', items: ['손쉬운 사용 › 오디오', '배경 사운드 켜기', '소리·음량 고르기', '제어 센터에 추가'], sub: '📌 저장해두고 오늘 밤 들어보세요'},
+    CTA]},
+  mobileid: {scenes: [
+    {kind: 'hook', tag: '🪪 지갑 없이 신분 확인', title: '모바일\n주민등록증', left: {label: '실물만', screen: '지갑 놓고\n나오면 곤란'}, right: {label: '모바일', screen: '폰으로\n신분 확인', top: '생활정보'}},
+    {kind: 'phone', tag: '① 준비', title: '모바일 신분증\n앱 설치', screen: '앱 마켓', rows: [['신분증 앱', '설치', 'teal'], ['본인 명의', '휴대폰', 'amber'], ['대상', '17세 이상', 'teal'], ['주민등록증', '보유자', 'teal']], note: '📱 대한민국 모바일 신분증 앱'},
+    {kind: 'phone', tag: '② 발급 방법 2가지', title: 'QR 발급 또는\nIC 주민등록증', screen: '발급 방법', rows: [['QR 발급', '주민센터', 'teal'], ['실물증', '지참', 'amber'], ['IC 주민증', '폰에 접촉', 'teal'], ['얼굴 인증', '진행', 'teal']], note: '🏢 QR은 주민센터에서 발급'},
+    {kind: 'stat', tag: '③ 어디서 쓰나', title: '실물과\n같은 효력', from: '실물 주민등록증만 인정', strike: true, to: '관공서·은행·병원에서도', caption: '※ 사용처는 계속 늘어나는 중이에요'},
+    {kind: 'compare', title: '알아두세요', cols: [['📱 폰 바꾸면', ['QR 발급은', '주민센터 재방문', 'IC 주민증은 접촉']], ['🚨 분실하면', ['폰만 분실 신고', '모바일만 정지', '실물은 그대로']]]},
+    {kind: 'check', title: '모바일 신분증\n체크', items: ['모바일 신분증 앱 설치', '본인 명의 폰 준비', 'QR 또는 IC로 발급', '분실 시 바로 신고'], sub: '📌 저장해두고 가족에게도 공유해요'},
+    CTA]},
+  pinapp: {scenes: [
+    {kind: 'hook', tag: '📵 폰 빌려줄 때 불안하죠?', title: '이 앱만\n쓰게 고정하기', left: {label: '그냥 주면', screen: '사진·카톡\n다 열림'}, right: {label: '고정하면', screen: '이 앱만\n사용 가능', top: '보안'}},
+    {kind: 'phone', tag: '① 아이폰', title: '손쉬운 사용 ›\n사용법 유도 접근', screen: '설정 › 손쉬운 사용', rows: [['유도 접근', '켜기', 'teal'], ['암호', '설정', 'amber'], ['원하는 앱', '열기', 'teal'], ['측면 버튼', '세 번', 'teal']], note: '🍎 다시 세 번 눌러 암호 입력하면 종료'},
+    {kind: 'phone', tag: '② 갤럭시', title: '보안 및 개인정보 ›\n앱 고정', screen: '설정 › 보안', rows: [['기타 보안', '설정', 'teal'], ['앱 고정', '켜기', 'amber'], ['최근 앱', '열기', 'teal'], ['앱 아이콘', '고정', 'teal']], note: '🌌 해제: 최근 앱 + 뒤로 버튼 길게'},
+    {kind: 'stat', tag: '③ 아이에게 줄 때', title: '영상 보다가\n딴 데 못 가게', from: '잠금 풀고 그냥 건네기', strike: true, to: '앱 고정하고 건네기', caption: '※ 아이폰은 시간 제한도 설정 가능'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['👶 아이에게', ['영상 보여줄 때', '게임 한 판만', '결제 실수 방지']], ['🙋 남에게', ['전화 한 통', '사진 보여줄 때', '길 안내 화면']]]},
+    {kind: 'check', title: '화면 고정\n체크', items: ['아이폰 사용법 유도 접근', '갤럭시 앱 고정', '암호·잠금 같이 설정', '해제 방법 기억하기'], sub: '📌 저장해두고 가족에게도 공유해요'},
+    CTA]}
+});
