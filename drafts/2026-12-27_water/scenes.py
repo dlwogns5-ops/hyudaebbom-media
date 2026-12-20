@@ -119,7 +119,7 @@ for k,v in cards.items(): v.save(f'{OUT}/s{k}.png')
 bn=banner(); bn.save(f'{OUT}/banner.png')
 
 import subprocess
-CD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','clips')
+CD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','clips')
 def run(a): subprocess.run(['ffmpeg','-loglevel','error','-y']+a,check=True)
 D=3.4
 # unbox 구간 왼쪽 아래 유심 카드 포장(작은 글씨·번호 가능)은 boxblur
