@@ -1,0 +1,5 @@
+주제: 폰이 물에 젖었을 때 공식 대처법(실사, 얼굴 등장) — 쌀통 금지(애플: 쌀 입자가 손상 가능) / 드라이기·외부 열원·압축공기·면봉·종이타월 금지(애플·삼성) / 말리기: 케이블 분리→보풀 없는 천→단자 아래로 톡톡→통풍, 선풍기 찬 바람 도움 / 아이폰 젖으면 케이블 충전·액세서리 연결 최소 5시간 뒤, 액체 감지 경고 시 30분 후 재시도·최대 24시간, Qi 무선충전은 뒷면 마르면 가능, 긴급 무시 가능 / 방수 갤럭시가 비눗물·기름·향수·선크림·알코올 액체에 젖으면 깨끗한 물 1~3분 헹굼, 바닷물도 헹굼 / 비방수폰: 전원 끄고 유심·SD 분리, 점검 전 전원 켜지 않기, 정상 작동해도 서비스센터 권장 / 이건 몰랐죠: 방수 성능은 영구적이지 않고 액체 손상은 보증 대상 아님(애플)
+출처: Apple 지원 2024-10-30 https://support.apple.com/102643 / Apple 지원 2026-10-28 https://support.apple.com/108039 / Samsung CA 2026-07-25 https://www.samsung.com/ca/support/mobile-devices/protect-galaxy-device-after-water-exposure/ / Samsung SA 2026-04-27 https://www.samsung.com/sa_en/support/mobile-devices/i-dropped-my-device-in-water/
+후킹: "폰 물에 빠지면 쌀통부터 찾죠? — 애플 공식 안내는 '하지 마세요'" (실사 위 overlay_low)
+사용한 클립: face_two_phones_4s.mp4 0.0~3.4초(①후킹, 얼굴 위쪽·글자 아래) / unbox_topdown_62s.mp4 23.5~26.9초(⑦'방수폰이라도 물 피해는 보증 밖', 필름 떼기 전 손 장면, 왼쪽 아래 유심 포장 boxblur) — IMEI·바코드 노출 없음
+참고: 12/20~12/26은 이미 릴스 예약돼 있어 가장 가까운 빈 날 12/27로. 12/22~12/24 풀 실사 릴스가 unbox 19.5/40/52·phone_place를 써서 겹치지 않는 구간 선택
