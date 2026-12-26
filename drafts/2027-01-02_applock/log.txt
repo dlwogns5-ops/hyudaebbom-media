@@ -3,4 +3,4 @@
 출처: https://support.apple.com/ko-kr/guide/iphone/iph00f208d05/ios / https://support.apple.com/guide/personal-safety/ipsd0be4c185/web / https://support.apple.com/ko-kr/guide/personal-safety/ipsb4de8251c/web / https://www.samsungsvc.co.kr/solution/42386 (2026-11-01) / https://www.samsungsvc.co.kr/solution/40006 (2026-09-30) / https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-use-the-secure-folder/ (2025-12-17)
 사용한 클립: face_look_phone_up_4s.mp4 0.3~3.7초(①후킹, 폰 보다가 카메라 봄, 얼굴 위쪽·글자 아래) / face_point_screen_3s.mp4 0.0~2.4초를 3.4초로 슬로우(⑥'폰 바꾸면 다시 설정', 갤럭시 홈 화면 짚기) — 두 클립 모두 첫 사용, IMEI·바코드 노출 없음. 최근 5편(12/28~1/1: face_two_phones, unbox, pack_parcel, phone_place, face_point_camera, two_phones_tap, face_stop_hand)과 안 겹침
 구성: 8장면 24.4초 (실사-카드4-실사-'이건 몰랐죠' 카드-CTA)
-예약: 2027-01-02 10:00 KST (Metricool 최고 시간대; 12/26~1/1은 이미 예약돼 있어 가장 가까운 빈 날)
+예약 안 함: 같은 시각(12/26 09:18) 다른 실행이 1/2 10:00에 중고폰 분실·도난 조회 릴스(Metricool id 486178706)를 먼저 예약 → 12/26~1/2 모두 차서 규칙대로 건너뜀. 빈 날 생기면 이 초안 사용(scenes.py의 CLIPS 경로는 drafts 기준으로 바꿔야 함).
