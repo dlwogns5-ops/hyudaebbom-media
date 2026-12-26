@@ -709,3 +709,63 @@ Object.assign(window.RV_TOPICS, {
     {kind: 'check', title: '화면 고정\n체크', items: ['아이폰 사용법 유도 접근', '갤럭시 앱 고정', '암호·잠금 같이 설정', '해제 방법 기억하기'], sub: '📌 저장해두고 가족에게도 공유해요'},
     CTA]}
 });
+
+// 주간 릴스 01-04 ~ 01-10 (기존 주제와 겹치지 않게)
+Object.assign(window.RV_TOPICS, {
+  flashalert: {scenes: [
+    {kind: 'hook', tag: '💡 전화 온 줄 몰랐다면?', title: '알림 오면\n플래시 깜빡이게', left: {label: '모르면', screen: '무음이라\n전화 놓침'}, right: {label: '알면', screen: '불빛으로\n바로 확인', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '손쉬운 사용 ›\n오디오/시각 효과', screen: '설정 › 손쉬운 사용', rows: [['오디오/시각', '누르기', 'teal'], ['LED 플래시', '켜기', 'amber'], ['무음 모드', '선택', 'teal'], ['잠금 상태', '깜빡임', 'teal']], note: '🍎 잠겨 있을 때 알림 오면 깜빡여요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '접근성 ›\n고급 설정', screen: '설정 › 접근성', rows: [['고급 설정', '누르기', 'teal'], ['플래시 알림', '누르기', 'teal'], ['카메라', '플래시', 'amber'], ['화면', '플래시', 'teal']], note: '🌌 깜빡일 앱도 고를 수 있어요'},
+    {kind: 'stat', tag: '③ 이럴 때 좋아요', title: '진동도 못 느낄\n시끄러운 곳', from: '알림 소리만 기다리기', strike: true, to: '불빛으로 한눈에 확인', caption: '※ 기종·버전마다 메뉴 이름이 조금 달라요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['🔇 조용할 때', ['회의·수업 중', '무음 모드', '아기 재울 때']], ['🔊 시끄러울 때', ['공사장·매장', '주방 일할 때', '귀가 어두운 분']]]},
+    {kind: 'check', title: '플래시 알림\n체크', items: ['아이폰 LED 플래시 경고', '갤럭시 플래시 알림', '깜빡일 앱 고르기', '부모님 폰도 켜드리기'], sub: '📌 저장해두고 지금 켜보세요'},
+    CTA]},
+  declinemsg: {scenes: [
+    {kind: 'hook', tag: '📵 전화 못 받을 때', title: '거절 메시지\n한 번에 보내기', left: {label: '그냥 끊으면', screen: '상대방\n서운함'}, right: {label: '메시지면', screen: '상황 바로\n전달', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '전화 올 때\n메시지 선택', screen: '수신 화면', rows: [['수신 화면', '메시지', 'teal'], ['답장', '고르기', 'amber'], ['직접 입력', '사용자화', 'teal'], ['전송', '자동 거절', 'teal']], note: '🍎 문구 편집: 설정 › 전화 › 문자로 응답'},
+    {kind: 'phone', tag: '② 갤럭시', title: '전화 앱 ›\n설정', screen: '전화 › 설정', rows: [['점 3개', '설정', 'teal'], ['거절 메시지', '누르기', 'amber'], ['문구', '입력', 'teal'], ['+ 버튼', '추가', 'teal']], note: '🌌 전화 올 때 메시지 보내기 위로 밀기'},
+    {kind: 'stat', tag: '③ 내 문구로', title: '자주 쓰는 말\n미리 저장', from: '끊고 나서 문자 따로 쓰기', strike: true, to: '거절과 동시에 메시지', caption: '※ 기종·버전마다 메뉴 이름이 조금 달라요'},
+    {kind: 'compare', title: '이런 문구 추천', cols: [['💼 일할 때', ['회의 중이에요', '끝나고 연락드릴게요', '운전 중이에요']], ['🏠 일상', ['병원이에요', '수업 중이에요', '곧 전화할게요']]]},
+    {kind: 'check', title: '거절 메시지\n체크', items: ['아이폰 문자로 응답', '갤럭시 거절 메시지', '자주 쓰는 문구 저장', '급하면 다시 전화하기'], sub: '📌 저장해두고 지금 바꿔보세요'},
+    CTA]},
+  sms112: {scenes: [
+    {kind: 'hook', tag: '🚨 말 못 할 위급 상황', title: '112에\n문자로 신고하기', left: {label: '모르면', screen: '소리 낼 수\n없어 포기'}, right: {label: '알면', screen: '문자로\n바로 신고', top: '생활정보'}},
+    {kind: 'phone', tag: '① 문자 신고', title: '112로\n문자 보내기', screen: '메시지 › 112', rows: [['받는 사람', '112', 'red'], ['위치', '먼저 적기', 'amber'], ['상황', '짧게 적기', 'teal'], ['전송', '누르기', 'teal']], note: '📩 국번 없이 112로 보내면 접수'},
+    {kind: 'phone', tag: '② 말 없는 112', title: '전화 걸고\n버튼 누르기', screen: '112 통화 중', rows: [['112', '전화 걸기', 'red'], ['말 대신', '버튼 톡톡', 'amber'], ['경찰 문자', '링크 열기', 'teal'], ['위치·영상', '전송', 'teal']], note: '🚓 경찰관 안내에 따라 진행해요'},
+    {kind: 'stat', tag: '③ 이것만 기억', title: '위치와 상황\n최대한 정확히', from: '전화로 말해야만 신고', strike: true, to: '문자·버튼으로도 신고', caption: '※ 출처: 정책브리핑(korea.kr)'},
+    {kind: 'compare', title: '문자에 꼭 적기', cols: [['📍 어디서', ['건물·상호명', '층·호수', '근처 큰길']], ['❗ 무슨 일', ['누가 위협하는지', '다친 사람', '지금 상황']]]},
+    {kind: 'check', title: '112 문자 신고\n체크', items: ['112로 문자 접수', '위치 먼저 적기', '전화 후 버튼 톡톡', '가족에게도 알려주기'], sub: '📌 저장하고 가족에게 꼭 공유해요'},
+    CTA]},
+  devname: {scenes: [
+    {kind: 'hook', tag: '👀 내 이름, 남들이 봐요', title: '내 폰 이름\n바꾸기', left: {label: '그대로면', screen: '홍길동의\niPhone'}, right: {label: '바꾸면', screen: '내 이름\n안 보임', top: '보안'}},
+    {kind: 'phone', tag: '① 아이폰', title: '설정 › 일반 ›\n정보', screen: '설정 › 일반', rows: [['정보', '누르기', 'teal'], ['이름', '누르기', 'amber'], ['새 이름', '입력', 'teal'], ['완료', '누르기', 'teal']], note: '🍎 블루투스·무선 연결 때 이 이름이 보여요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '설정 ›\n휴대전화 정보', screen: '휴대전화 정보', rows: [['휴대전화', '정보', 'teal'], ['편집', '누르기', 'amber'], ['새 이름', '입력', 'teal'], ['완료', '누르기', 'teal']], note: '🌌 기종마다 메뉴 위치가 조금 달라요'},
+    {kind: 'stat', tag: '③ 이렇게 지어요', title: '실명 대신\n별명으로', from: '홍길동의 iPhone', strike: true, to: '내폰 · 거실폰 같은 별명', caption: '※ 전화번호·생일도 넣지 마세요'},
+    {kind: 'compare', title: '이름이 보이는 곳', cols: [['📡 무선 연결', ['블루투스 목록', '차량 오디오', '무선 이어폰']], ['🔗 연결할 때', ['컴퓨터 연결', '주변 기기 목록', '무선 연결 화면']]]},
+    {kind: 'check', title: '폰 이름\n체크', items: ['실명 넣지 않기', '번호·생일 넣지 않기', '내가 알아볼 별명', '가족 폰도 확인'], sub: '📌 저장해두고 지금 바꿔보세요'},
+    CTA]},
+  magnifier: {scenes: [
+    {kind: 'hook', tag: '🔍 작은 글씨 안 보일 때', title: '아이폰\n확대기 쓰기', left: {label: '모르면', screen: '눈 찡그리며\n가까이'}, right: {label: '알면', screen: '카메라로\n크게 보기', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 여는 법', title: '확대기 앱\n찾기', screen: '앱 보관함', rows: [['앱 보관함', '열기', 'teal'], ['유틸리티', '폴더', 'teal'], ['확대기', '누르기', 'amber'], ['카메라', '비추기', 'teal']], note: '🍎 Siri에게 확대기 열어 줘도 OK'},
+    {kind: 'phone', tag: '② 이렇게 써요', title: '막대로\n확대 조절', screen: '확대기 화면', rows: [['막대', '좌우로', 'teal'], ['손전등', '켜기', 'amber'], ['정지 화면', '고정', 'teal'], ['밝기·대비', '조절', 'teal']], note: '📷 정지 화면은 사진에 저장 안 돼요'},
+    {kind: 'stat', tag: '③ 더 빠르게', title: '제어 센터에\n추가하기', from: '매번 앱 찾아 들어가기', strike: true, to: '제어 센터에서 바로 열기', caption: '※ 설정 › 제어 센터에서 추가해요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['💊 생활', ['약 봉투 글씨', '영수증 금액란', '제품 뒷면']], ['🌙 어두울 때', ['식당 메뉴판', '계량기 숫자', '전선 뒤 라벨']]]},
+    {kind: 'check', title: '확대기\n체크', items: ['유틸리티 폴더 확인', '막대로 확대 조절', '어두우면 손전등', '부모님 폰에 추가'], sub: '📌 저장하고 부모님께 공유해요'},
+    CTA]},
+  measure: {scenes: [
+    {kind: 'hook', tag: '📏 줄자 없을 때', title: '아이폰\n측정 앱', left: {label: '모르면', screen: '줄자 찾아\n온 집 뒤짐'}, right: {label: '알면', screen: '폰으로\n대충 길이', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 길이 재기', title: '측정 앱\n+ 버튼 두 번', screen: '측정 앱', rows: [['시작점', '맞추기', 'teal'], ['+ 버튼', '누르기', 'amber'], ['끝점까지', '천천히', 'teal'], ['+ 버튼', '한 번 더', 'teal']], note: '🍎 유틸리티 폴더에 있어요'},
+    {kind: 'phone', tag: '② 수평 맞추기', title: '측정 앱 ›\n수평', screen: '측정 › 수평', rows: [['수평', '누르기', 'teal'], ['액자에', '대기', 'teal'], ['초록색', '되면 OK', 'amber'], ['다시', '화면 탭', 'teal']], note: '🖼 액자·선반 달 때 유용해요'},
+    {kind: 'stat', tag: '③ 네모난 물건', title: '사각형은\n자동으로 측정', from: '가로·세로 따로 재기', strike: true, to: '네모 테두리 뜨면 탭', caption: '※ 측정값은 대략적인 값이에요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['🏠 집에서', ['가구 들어갈 자리', '액자 수평', '선반 달기']], ['📦 밖에서', ['택배 상자 크기', '중고 가구 확인', '캐리어 크기']]]},
+    {kind: 'check', title: '측정 앱\n체크', items: ['+ 버튼으로 시작·끝', '수평은 초록색 확인', '사각형 자동 측정', '정확한 치수는 줄자로'], sub: '📌 저장해두고 바로 써보세요'},
+    CTA]},
+  keyfeedback: {scenes: [
+    {kind: 'hook', tag: '⌨️ 타자 칠 때 딸깍딸깍?', title: '키보드\n소리·진동 설정', left: {label: '그대로면', screen: '조용한 곳\n민망'}, right: {label: '바꾸면', screen: '내 취향\n딱 맞게', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '사운드 및 햅틱 ›\n키보드 피드백', screen: '설정 › 사운드', rows: [['키보드', '피드백', 'teal'], ['사운드', '켜기·끄기', 'amber'], ['햅틱', '켜기·끄기', 'teal'], ['iOS 16', '이상', 'teal']], note: '🍎 햅틱은 배터리에 영향 줄 수 있어요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '소리 및 진동 ›\n시스템 진동', screen: '설정 › 소리', rows: [['시스템', '진동', 'teal'], ['삼성 키보드', '끄기', 'amber'], ['소리도', '따로 설정', 'teal'], ['진동 세기', '조절', 'teal']], note: '🌌 버전마다 메뉴 이름이 조금 달라요'},
+    {kind: 'stat', tag: '③ 이렇게 추천', title: '소리는 끄고\n진동만 살짝', from: '딸깍 소리 그대로', strike: true, to: '소리 끄고 햅틱만', caption: '※ 햅틱은 배터리 사용량이 늘 수 있어요'},
+    {kind: 'compare', title: '상황별 추천', cols: [['🔇 끄기', ['도서관·회의', '밤에 침대에서', '대중교통']], ['📳 켜기', ['오타가 잦을 때', '빠르게 칠 때', '부모님 폰']]]},
+    {kind: 'check', title: '키보드\n체크', items: ['아이폰 키보드 피드백', '갤럭시 시스템 진동', '소리·진동 따로 선택', '배터리도 생각하기'], sub: '📌 저장해두고 지금 바꿔보세요'},
+    CTA]}
+});
