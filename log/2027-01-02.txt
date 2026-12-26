@@ -2,3 +2,4 @@
 출처: 정책브리핑 https://www.korea.kr/news/policyNewsView.do?newsId=148943772 , newsId=148943704 , newsId=148792437 (세션 네트워크 제한으로 원문 직접 열지 못함, 검색 결과에 인용된 내용만 사용)
 후킹: 중고폰 사기 전 잠깐! 산 뒤에 갑자기 막힐 수 있어요
 사용한 클립: face_stop_hand 0~2.3 / unbox 40.3~42.6 / face_point_screen 0~2.3 / two_phones_tap 1.2~3.5 / face_look_phone_up 1.2~3.5 / phone_place 0.6~2.9 / face_point_camera 5.2~7.5 / pack_parcel 5.5~7.8
+예약: 2027-01-02 10:00 KST (Metricool id 486178706)
