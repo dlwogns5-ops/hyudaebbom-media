@@ -1,0 +1,5 @@
+주제: 약정 기간 ≠ 할부 기간(풀 실사, 새 얼굴 클립) — 24개월 약정 + 36개월 할부면 약정이 끝나도 폰값 12개월치 남음 / 100만원·연 5.9%·원리금 균등 직접 계산: 36개월 월 30,377원, 24회 납부 후 잔액 약 353,133원, 이자 합계 24개월 62,614원 vs 36개월 93,559원 / 번호이동·해지해도 남은 할부금은 그대로 / 통신사 앱·114 조회
+출처: T world FAQ(연 5.9%, 원리금 균등, MY>나의 가입 정보) https://m.tworld.co.kr/customer/faq/view?faq_Id=1000054169 (이번 실행에선 검색 요약으로만 확인, 11/30 log에서 인용한 페이지) / 약정·할부 기간 차이: 검색 요약으로 확인
+후킹: 2년 약정 끝났는데 폰값이 남았다고요?
+사용한 클립: face_surprised 0~2.3 / two_phones_tap 0.6~2.9 / contract_pen_circle 0~2.3(전체 강한 blur) / face_show_phone_back 0~2.3 / face_look_phone_up 0.8~3.1 / face_point_screen 0~2.3 / face_point_camera 5.2~7.5 / pack_parcel 5.5~7.8
+예약: 2026-12-31 10:00 KST (Metricool id 483425279)
