@@ -1,0 +1,7 @@
+주제: 꺼진 폰도 위치가 보일 수 있다 — 아이폰 일부 기종 전원 꺼짐·배터리 부족에도 최대 24시간 위치 전송, 나의 찾기 3개 스위치 / 갤럭시 오프라인 찾기·마지막 위치 보내기, 전원 꺼지면 마지막 위치만 / 분실 모드 + 통신사 분실 정지 (11/22 분실신고·분실정지 편과 다른 각도)
+출처: https://www.apple.com/kr/icloud/find-my/ / https://support.apple.com/en-us/102648 / https://www.samsungsvc.co.kr/solution/1003728 / https://www.samsungsvc.co.kr/solution/42457 / https://www.samsung.com/us/support/answer/ANS10003600/ (네트워크 제한으로 원문 페이지는 못 열고 검색 결과의 인용문으로 확인)
+후킹: "잃어버린 폰이 꺼져 있다면? — 그래도 위치를 볼 수 있는 설정이 있어요"
+사용한 클립: face_surprised_2s.mp4 0.0~2.0초(①, 3.4초로 슬로우) / face_show_phone_back_4s.mp4 0.0~1.8초(⑥, 3.4초로 슬로우)
+참고: 얼굴 클립은 배경 게시물을 흐리게 처리해서 사용
+구성: 8장면 24.4초
+블로그 원고: 만들지 않음
