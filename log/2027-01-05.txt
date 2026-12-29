@@ -1,0 +1,7 @@
+주제: 기초연금 수급자 등 통신요금 감면 — 신청해야 적용(자동 아님) / 기초연금 수급자 월정액·국내 음성·데이터 50%, 월 최대 1만1천원 / 2026년 상반기 감면 대상 1,067만명 중 약 210만명 미감면(미수혜율 19.7%), 놓친 혜택 약 1,743억원 / 신청: 1523, 통신사 114·대리점, 주민센터, 복지로·정부24 / 생계·의료급여 월 최대 3만3천5백원, 주거·교육급여·차상위 월 최대 2만1천5백원, 장애인·일부 국가유공자 35% / 본인 명의 회선 원칙, 중복 불가
+(12/28 초안 drafts/2027-01-04_gammyeon 재사용, 12/29 재확인)
+출처: 쿠키뉴스 2026-09-21 https://www.kukinews.com/article/view/kuk202609210029 / SBS Biz https://biz.sbs.co.kr/amp/article/20000335791 / CEO스코어데일리 2026-09-21 https://www.ceoscoredaily.com/page/view/2026092115082433271 / 디지털타임스 2026-04-20 https://www.dt.co.kr/article/12058438 / 경제시그널 2026-08-01 https://www.economicsignal.co.kr/news/articleView.html?idxno=1215 / 정책브리핑 2021-10-07 https://www.korea.kr/news/policyNewsView.do?newsId=148893578
+후킹: "통신비 할인, 210만 명이 놓쳤어요 — 부모님이 기초연금 받으시면 꼭 보세요" (실사 위 overlay_low)
+사용한 클립: face_two_phones_4s.mp4 0.0~3.4초(①후킹, 얼굴 위쪽·글자 아래) — IMEI·바코드 노출 없음. 1/4 릴스가 face_surprised, 12/31~1/4 릴스가 unbox·phone_place·pack_parcel·나머지 얼굴 클립을 써서(Metricool 영상 프레임으로 확인) 겹치지 않는 face_two_phones 만 사용, ⑥은 '본인 명의' 카드로 대체
+구성: 8장면 24.4초 (실사-카드7, 마지막 CTA)
+예약: 2027-01-05 10:00 (Asia/Seoul, 화 최고 시간대)
