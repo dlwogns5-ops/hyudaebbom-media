@@ -1,0 +1,6 @@
+주제: 큐싱(QR코드 피싱) — 진짜 QR 위에 가짜 스티커 덧붙이기(공유 킥보드·공공자전거, 과기정통부 2024.10 관계부처 주의) / 가짜 주차위반 안내문 '과태료 납부' QR(2024.8 파주시) / 대출 안내 메일 QR로 1,000만원, 추가인증 QR로 35만원 소액결제 사례 / 악성 앱 → 개인·금융정보 유출, 소액결제, 원격조종 / 경찰청 예방수칙 4가지(출처 불명 QR 금지, 공공장소 QR 스티커 확인, 링크 주소 확인, 개인정보 입력·앱 설치 금지) / KISA 카카오톡 '보호나라' 큐싱 확인(QR 촬영해 보내면 10분 안 정상·주의·악성) / 감염 의심: 비행기 모드 → 백신 삭제 → 금융회사 지급정지, 송금 시 112, 상담 118
+출처: 정책브리핑(과기정통부) 2024-10-24 https://www.korea.kr/news/policyNewsView.do?newsId=148935455 / 정책브리핑(경찰청) 2024-03-06 https://www.korea.kr/news/policyNewsView.do?newsId=148926659 / 정책브리핑 2025-01-23 https://m.korea.kr/news/reporterView.do?newsId=148938885 / 뉴시스 2026-01-13 https://www.newsis.com/view/NISX20260112_0003472942 / 매일신문 2026-09-24 https://www.imaeil.com/page/view/2026092412190559016
+후킹: "QR 한 번 찍었는데 폰이 털린다? — 진짜 QR 위에 가짜를 붙여요" (실사 위 overlay_low)
+사용한 클립: face_point_camera_8s.mp4 4.1~7.5초(①후킹, 정면→카메라 쪽 손짓, 얼굴 위쪽·글자 아래) — IMEI·바코드 노출 없음. 최근 5편(1/1~1/5) Metricool 영상 프레임 확인: face_stop_hand·face_look_phone_up·face_two_phones·face_point_screen·face_show_phone_back·two_phones_tap·unbox 사용, face_point_camera 4.1~7.5는 없음. ⑥은 '이건 몰랐죠? 이미 찍었다면' 카드
+구성: 8장면 24.4초 (실사-카드7, 마지막 CTA)
+예약 안 함: 같은 날(12/30 09:18) 다른 실행이 1/6 10:00에 번호이동 전 해지 금지 릴스(Metricool id 493197435)를 먼저 예약 → 12/30~1/6 모두 차서 규칙대로 건너뜀. 빈 날 생기면 이 초안 사용(caption.txt 포함, scenes.py CLIPS 경로는 drafts 기준이라 CLIPS=clips 절대경로 지정 권장).
