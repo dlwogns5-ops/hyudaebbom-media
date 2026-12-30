@@ -1,0 +1,8 @@
+주제: 번호이동 전에 해지부터 하면 안 되는 이유 — 미리 해지하면 번호이동 불가(SKT·KT) / 번호이동 시 기존 회선 계약은 부가서비스 포함 자동 해지(KT 약관) / 잔여 할부금은 완납 또는 할부 유지 선택(KT) / 번호이동·신규가입·명의변경 후 3개월 제한, 기간 내에는 KTOA 번호이동관리센터에 직접 신청
+출처: https://www.tworld.co.kr/normal.do?serviceId=S_WITH0018&viewId=V_CENT0728&seqNo=23 / https://m.tworld.co.kr/customer/svc-info/service/detail?code=C00013 / https://help.kt.com/serviceinfo/ServiceJoinGuideL2.do / KT 5G 이용약관 2026.9 (corp.kt.com) / https://www.ktoa.or.kr/ko/business/mnp/contents
+확인 방법: 위 페이지는 네트워크 제한으로 직접 열지 못하고 웹 검색 결과에 인용된 내용으로 확인
+후킹: "해지부터 하면 내 번호 못 옮겨요 — 통신사 바꾸기 전, 순서부터 보세요" (실사 위 overlay_low)
+사용한 클립: face_stop_hand_3s.mp4 0.0~3.4초(①후킹) — IMEI·바코드 노출 없음. 12/30~1/5 예약 영상의 첫 장면은 static.metricool.com 접속 제한으로 대조하지 못함
+구성: 7장면 21.4초 (실사-카드5-CTA), 카드 글자 수를 줄임
+예약시간: 2027-01-06 10:00 KST (수 최고 시간대)
+블로그 원고: 만들지 않음
