@@ -4,4 +4,4 @@
 사용한 클립: face_point_camera_8s.mp4 4.1~7.5초(①후킹, 정면→카메라 쪽 손짓, 얼굴 위쪽·글자 아래) — IMEI·바코드 노출 없음. 최근 5편(1/1~1/5) Metricool 영상 프레임 확인: face_stop_hand·face_look_phone_up·face_two_phones·face_point_screen·face_show_phone_back·two_phones_tap·unbox 사용, face_point_camera 4.1~7.5는 없음. ⑥은 '이건 몰랐죠? 이미 찍었다면' 카드
 구성: 8장면 24.4초 (실사-카드7, 마지막 CTA)
 (12/30 초안 drafts/2027-01-06_qshing 재사용, 12/31 사실 재확인·1/6 릴스 첫 장면 face_stop_hand 확인 → face_point_camera 4.1~7.5는 최근 5편(1/2~1/6) 미사용)
-예약: 2027-01-07 10:00 (Asia/Seoul, 목 최고 시간대)
+예약: 2027-01-07 10:00 (Asia/Seoul) — 같은 날 12/31 09:17 다른 실행이 같은 큐싱 릴스를 먼저 예약(Metricool id 495248380). 이 실행은 중복 방지로 예약하지 않음, 파일만 정리.
