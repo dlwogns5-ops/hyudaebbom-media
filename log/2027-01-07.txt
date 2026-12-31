@@ -3,4 +3,4 @@
 후킹: "QR 한 번 찍었는데 폰이 털린다? — 진짜 QR 위에 가짜를 붙여요" (실사 위 overlay_low)
 사용한 클립: face_point_camera_8s.mp4 4.1~7.5초(①후킹, 정면→카메라 쪽 손짓, 얼굴 위쪽·글자 아래) — IMEI·바코드 노출 없음. 최근 5편(1/1~1/5) Metricool 영상 프레임 확인: face_stop_hand·face_look_phone_up·face_two_phones·face_point_screen·face_show_phone_back·two_phones_tap·unbox 사용, face_point_camera 4.1~7.5는 없음. ⑥은 '이건 몰랐죠? 이미 찍었다면' 카드
 구성: 8장면 24.4초 (실사-카드7, 마지막 CTA)
-예약 안 함: 같은 날(12/30 09:18) 다른 실행이 1/6 10:00에 번호이동 전 해지 금지 릴스(Metricool id 493197435)를 먼저 예약 → 12/30~1/6 모두 차서 규칙대로 건너뜀. 빈 날 생기면 이 초안 사용(caption.txt 포함, scenes.py CLIPS 경로는 drafts 기준이라 CLIPS=clips 절대경로 지정 권장).
+예약: 2027-01-07 10:00 (Asia/Seoul, 목 최고 시간대), Metricool id 495248380. 12/30 초안 drafts/2027-01-06_qshing 재사용(사실 확인은 12/30 기준, 재확인 안 함)
