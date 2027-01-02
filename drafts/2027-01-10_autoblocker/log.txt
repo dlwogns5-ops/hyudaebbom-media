@@ -1,0 +1,6 @@
+주제: 갤럭시 '보안 위험 자동 차단'(Auto Blocker) — 공식 스토어 밖 앱 설치·USB 악성 명령·메시지 악성 의심 이미지·비공식 업데이트 차단 / 켜는 법 설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단 / One UI 6.1.1 이상 출시 기기는 기본 켜짐, 이전 버전에서 업데이트한 기기는 기존 설정 유지(꺼져 있을 수 있음) / 최대 제한(앱 검사·링크 미리보기 차단·보안 없는 와이파이 자동 연결 차단, 대신 업무 앱·2G 제한) / "설정 꺼 달라"면 사기 의심
+출처: 삼성전자서비스 2024-07-11 https://www.samsungsvc.co.kr/solution/1711930 / Samsung US https://www.samsung.com/us/support/answer/ANS10003636 / 뉴시스 2026-06-16 https://mobile.newsis.com/view/NISX20260616_0003670438 / 정책브리핑 2026-02-09 https://www.korea.kr/news/policyNewsView.do?newsId=148959241
+후킹: "모르는 앱이 몰래 깔린다? — 갤럭시엔 막는 스위치가 있어요" (실사 위 overlay_low)
+사용한 클립: face_point_screen_3s.mp4 0.0~2.4초를 3.4초로 슬로우(①후킹) / unbox_topdown_62s.mp4 44.0~47.4초(⑥'이거 꺼 주세요 하면 끊으세요', overlay) — IMEI·바코드 노출 없음. 최근 5편(1/4~1/8) Metricool 영상 프레임 확인: face_surprised·face_show_phone_back(1/4), face_two_phones(1/5), face_stop_hand(1/6), face_point_camera(1/7), phone_place(1/8)
+구성: 8장면 24.4초 (실사-카드5-실사-CTA)
+예약: 안 함 — 2027-01-02 09:19 다른 실행이 1/9 10:00 릴스(갤럭시↔아이폰 데이터 옮기기, Metricool id 498619481)를 먼저 예약해 1/2~1/9 모두 찬 상태. 다음 빈 날(1/10 이후)에 재사용.
