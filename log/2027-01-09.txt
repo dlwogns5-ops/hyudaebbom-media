@@ -1,0 +1,7 @@
+주제: 새 폰 데이터 옮기기 — 갤럭시→아이폰('iOS로 이동', 첫 설정 때, 이미 끝냈으면 지우거나 수동 이동, 전송 중 다른 앱·전화 금지, 충전) / 아이폰→갤럭시(스마트 스위치, 무선은 iCloud 동기화분만, 유선은 저장 공간 최적화 시 사진 누락 가능) / 카톡 대화는 갤럭시 간만 스마트 스위치 이동 / 헌 폰 초기화는 마지막
+출처(검색 결과 요약으로 확인, 원문 페이지는 네트워크 설정으로 직접 열지 못함): https://support.apple.com/en-us/118670 / https://support.apple.com/en-us/120035 / https://www.samsungsvc.co.kr/solution/1017730 / https://www.samsungsvc.co.kr/solution/38683 / https://www.samsungsvc.co.kr/solution/1017725
+후킹: "새 폰 데이터 옮기기 — 순서 틀리면 초기화" (실사 위 overlay_low)
+사용한 클립: two_phones_tap_4s.mp4 0.3~3.7초(①후킹) — IMEI·바코드 없음. 1/4~1/8 예약 영상은 접속이 막혀 클립 중복 여부 확인 못 함
+구성: 8장면 24.4초 (실사-카드7, 마지막 CTA)
+참고: drafts/2026-12-18_naeguje 는 12/19에 이미 게시된 주제 → 재사용 금지. 블로그 원고는 이번에 만들지 않음
+예약: 2027-01-09 10:00 (Asia/Seoul)
