@@ -769,3 +769,63 @@ Object.assign(window.RV_TOPICS, {
     {kind: 'check', title: '키보드\n체크', items: ['아이폰 키보드 피드백', '갤럭시 시스템 진동', '소리·진동 따로 선택', '배터리도 생각하기'], sub: '📌 저장해두고 지금 바꿔보세요'},
     CTA]}
 });
+
+// 주간 릴스 01-11 ~ 01-17 (기존 주제와 겹치지 않게)
+Object.assign(window.RV_TOPICS, {
+  lockpreview: {scenes: [
+    {kind: 'hook', tag: '👀 잠금화면에 카톡 내용이?', title: '잠금화면 알림\n내용 숨기기', left: {label: '그대로면', screen: '옆 사람이\n다 읽음'}, right: {label: '숨기면', screen: '앱 이름만\n보여요', top: '보안'}},
+    {kind: 'phone', tag: '① 아이폰', title: '설정 › 알림 ›\n미리보기 표시', screen: '설정 › 알림', rows: [['미리보기', '표시', 'teal'], ['잠겨있지', '않을 때', 'amber'], ['안 함', '선택 가능', 'teal'], ['앱별로', '따로 설정', 'teal']], note: '🍎 잠금 풀면 내용이 보여요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '설정 › 알림 ›\n내용 숨기기', screen: '설정 › 알림', rows: [['잠겼을 때', '숨기기', 'amber'], ['항상', '표시', 'teal'], ['앱 알림', '앱 선택', 'teal'], ['앱별로', '따로 설정', 'teal']], note: '🌌 One UI 8 기준 · 버전마다 달라요'},
+    {kind: 'stat', tag: '③ 이럴 때 꼭', title: '책상 위에\n폰 올려둘 때', from: '메시지 내용 그대로 노출', strike: true, to: '잠금 풀어야 내용 보임', caption: '※ 인증번호 문자도 가려져요'},
+    {kind: 'compare', title: '숨기면 좋은 알림', cols: [['💬 메시지', ['카톡·문자', '인증번호', '가족 대화']], ['🏦 금융', ['입출금 알림', '카드 결제', '택배·주문']]]},
+    {kind: 'check', title: '알림 숨기기\n체크', items: ['아이폰 미리보기 표시', '갤럭시 내용 숨기기', '앱별로 따로 설정', '인증번호도 가려져요'], sub: '📌 저장해두고 지금 바꿔보세요'},
+    CTA]},
+  voiceiso: {scenes: [
+    {kind: 'hook', tag: '📞 시끄러운 곳에서 통화', title: '내 목소리만\n또렷하게', left: {label: '그대로면', screen: '뭐라고?\n안 들려'}, right: {label: '음성 분리', screen: '주변 소음\n줄여줘요', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 통화 중에', title: '제어 센터\n열기', screen: '통화 중 화면', rows: [['오른쪽 위', '아래로', 'teal'], ['제어 센터', '열림', 'teal'], ['앱 제어기', '누르기', 'amber'], ['마이크 모드', '찾기', 'teal']], note: '🍎 통화하는 중에만 메뉴가 보여요'},
+    {kind: 'phone', tag: '② 모드 고르기', title: '마이크 모드 ›\n음성 분리', screen: '마이크 모드', rows: [['음성 분리', '선택', 'amber'], ['소음', '줄여줌', 'teal'], ['표준', '기본값', 'teal'], ['자동', 'iOS 18+', 'teal']], note: '🍎 일반 전화는 iOS 16.4 이상'},
+    {kind: 'stat', tag: '③ 한 번 켜두면', title: '선택한 앱에\n적용돼요', from: '통화 때마다 소리 지르기', strike: true, to: '음성 분리로 또렷하게', caption: '※ 출처: Apple 지원 (support.apple.com)'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['🚇 밖에서', ['지하철·버스', '길거리 통화', '바람 부는 날']], ['🏠 안에서', ['TV 켜진 거실', '아이 노는 소리', '카페·식당']]]},
+    {kind: 'check', title: '음성 분리\n체크', items: ['통화 중 제어 센터', '앱 제어기 누르기', '마이크 모드 › 음성 분리', 'iPhone XR·XS 이후'], sub: '📌 저장해두고 다음 통화 때 켜보세요'},
+    CTA]},
+  dupphoto: {scenes: [
+    {kind: 'hook', tag: '📸 같은 사진이 여러 장?', title: '중복 사진\n한 번에 정리', left: {label: '하나씩', screen: '골라서\n지우기 힘듦'}, right: {label: '병합하면', screen: '한 번에\n깔끔 정리', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 찾는 법', title: '사진 앱 ›\n중복된 항목', screen: '사진 앱', rows: [['사진 앱', '열기', 'teal'], ['모음', '누르기', 'teal'], ['기타', '누르기', 'teal'], ['중복 항목', '누르기', 'amber']], note: '🍎 아이폰 사진 앱 기준이에요'},
+    {kind: 'phone', tag: '② 합치는 법', title: '병합 누르기', screen: '중복된 항목', rows: [['중복 세트', '확인', 'teal'], ['병합', '누르기', 'amber'], ['항목 병합', '한 번 더', 'teal'], ['완료', '정리 끝', 'teal']], note: '🍎 병합 전 세트를 꼭 확인해요'},
+    {kind: 'stat', tag: '③ 정리하면', title: '저장공간도\n여유롭게', from: '똑같은 사진 수십 장', strike: true, to: '중복은 한 장으로 합치기', caption: '※ 출처: Apple 지원 (support.apple.com)'},
+    {kind: 'compare', title: '중복이 잘 생겨요', cols: [['💬 받은 사진', ['카톡 저장', '단톡방 사진', '여러 번 저장']], ['📲 내 사진', ['스크린샷 반복', '편집 후 저장', '백업 복원']]]},
+    {kind: 'check', title: '중복 사진\n체크', items: ['사진 › 모음', '기타 › 중복된 항목', '병합 누르기', '병합 전 한 번 확인'], sub: '📌 저장해두고 주말에 정리해요'},
+    CTA]},
+  quickcam: {scenes: [
+    {kind: 'hook', tag: '📷 결정적 순간 놓쳤다면', title: '카메라\n1초 만에 켜기', left: {label: '모르면', screen: '잠금 풀고\n앱 찾다 놓침'}, right: {label: '알면', screen: '바로\n찰칵', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 아이폰', title: '잠금 화면에서\n왼쪽으로 밀기', screen: '잠금 화면', rows: [['잠금 화면', '켜기', 'teal'], ['왼쪽으로', '쓸어넘기기', 'amber'], ['카메라', '바로 열림', 'teal'], ['아이콘', '길게 눌러도', 'teal']], note: '🍎 잠금 안 풀어도 바로 열려요'},
+    {kind: 'phone', tag: '② 갤럭시', title: '측면 버튼\n두 번 누르기', screen: '설정 › 유용한 기능', rows: [['측면 버튼', '누르기', 'teal'], ['두 번', '누르기', 'teal'], ['카메라', '빠른 실행', 'amber'], ['측면 버튼', '두 번 딸깍', 'teal']], note: '🌌 삼성전자서비스 안내 경로'},
+    {kind: 'stat', tag: '③ 이럴 때 좋아요', title: '아이 웃는 순간\n바로 찍기', from: '잠금 해제 › 앱 찾기', strike: true, to: '한 동작으로 카메라 켜기', caption: '※ 기종·버전마다 메뉴가 조금 달라요'},
+    {kind: 'compare', title: '이럴 때 써보세요', cols: [['👶 일상', ['아이·반려동물', '하늘·노을', '맛집 음식']], ['📝 급할 때', ['주차 위치', '안내문 찍기', '차 번호판']]]},
+    {kind: 'check', title: '빠른 카메라\n체크', items: ['아이폰 왼쪽으로 밀기', '갤럭시 측면 버튼 두 번', '설정 한 번만 켜두기', '가족 폰도 알려주기'], sub: '📌 저장해두고 지금 켜보세요'},
+    CTA]},
+  autospeaker: {scenes: [
+    {kind: 'hook', tag: '🔊 전화 오면 늘 스피커?', title: '통화 자동\n스피커 설정', left: {label: '매번', screen: '스피커\n버튼 누르기'}, right: {label: '설정하면', screen: '받자마자\n스피커로', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 경로', title: '손쉬운 사용 ›\n터치', screen: '설정 › 손쉬운 사용', rows: [['손쉬운 사용', '누르기', 'teal'], ['터치', '누르기', 'teal'], ['오디오 통화', '수단', 'amber'], ['스피커', '선택', 'teal']], note: '🍎 헤드셋·자동도 고를 수 있어요'},
+    {kind: 'phone', tag: '② 자동 응답', title: '전화 자동 응답\n켜기', screen: '오디오 통화 수단', rows: [['자동 응답', '켜기', 'amber'], ['응답 시간', '조절', 'teal'], ['− + 버튼', '누르기', 'teal'], ['시간 뒤', '자동 연결', 'teal']], note: '🍎 손 못 쓸 때 자동으로 받아요'},
+    {kind: 'stat', tag: '③ 이럴 때 좋아요', title: '요리·운전 중\n손이 바쁠 때', from: '젖은 손으로 버튼 찾기', strike: true, to: '받자마자 스피커 통화', caption: '※ 출처: Apple 지원 (support.apple.com)'},
+    {kind: 'compare', title: '이런 분께 추천', cols: [['👵 부모님', ['귀가 어두운 분', '늘 스피커 통화', '버튼이 어려운 분']], ['🙌 손 바쁠 때', ['요리할 때', '청소할 때', '아이 안고 있을 때']]]},
+    {kind: 'check', title: '자동 스피커\n체크', items: ['손쉬운 사용 › 터치', '오디오 통화 수단', '스피커 선택', '필요하면 자동 응답'], sub: '📌 저장하고 부모님 폰에도 켜드려요'},
+    CTA]},
+  tapwake: {scenes: [
+    {kind: 'hook', tag: '👆 버튼 안 누르고 화면 켜기', title: '화면 톡톡\n두 번 눌러 켜기', left: {label: '모르면', screen: '매번 측면\n버튼 찾기'}, right: {label: '알면', screen: '화면 톡톡\n바로 켜짐', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 갤럭시', title: '유용한 기능 ›\n동작 및 제스처', screen: '설정 › 유용한 기능', rows: [['동작 및', '제스처', 'teal'], ['두 번 눌러', '화면 켜기', 'amber'], ['두 번 눌러', '화면 끄기', 'teal'], ['켜기', '누르기', 'teal']], note: '🌌 끄기는 빈 곳을 두 번 톡톡'},
+    {kind: 'phone', tag: '② 아이폰', title: '손쉬운 사용 ›\n터치', screen: '설정 › 손쉬운 사용', rows: [['터치', '누르기', 'teal'], ['탭하여', '깨우기', 'amber'], ['화면 탭', '켜짐', 'teal'], ['지원 모델', '확인', 'teal']], note: '🍎 아이폰은 한 번 탭으로 깨워요'},
+    {kind: 'stat', tag: '③ 책상 위에서', title: '폰 들지 않고\n시간 확인', from: '폰 들고 측면 버튼', strike: true, to: '화면 톡톡 두 번', caption: '※ 기종·버전마다 메뉴가 조금 달라요'},
+    {kind: 'compare', title: '켤까 끌까', cols: [['✅ 켜면 좋아요', ['책상 위 폰', '거치대 폰', '시간 확인']], ['⛔ 끄면 좋아요', ['주머니 속', '가방 속', '자꾸 켜질 때']]]},
+    {kind: 'check', title: '두 번 탭\n체크', items: ['갤럭시 동작 및 제스처', '아이폰 탭하여 깨우기', '자꾸 켜지면 끄기', '내 습관에 맞게'], sub: '📌 저장해두고 지금 바꿔보세요'},
+    CTA]},
+  shakeundo: {scenes: [
+    {kind: 'hook', tag: '📳 폰 흔들면 뜨는 창?', title: '흔들어서\n실행 취소', left: {label: '모르면', screen: '갑자기 뜬\n창에 당황'}, right: {label: '알면', screen: '지운 글자\n되살리기', top: '꿀팁'}},
+    {kind: 'phone', tag: '① 이렇게 써요', title: '글 지웠을 때\n폰 흔들기', screen: '메모 · 메시지', rows: [['글자', '실수로 삭제', 'red'], ['폰을', '살짝 흔들기', 'amber'], ['실행 취소', '누르기', 'teal'], ['글자', '되살아남', 'teal']], note: '🍎 입력하던 내용을 되돌려요'},
+    {kind: 'phone', tag: '② 끄는 법', title: '손쉬운 사용 ›\n터치', screen: '설정 › 손쉬운 사용', rows: [['터치', '누르기', 'teal'], ['흔들어서', '실행 취소', 'amber'], ['끄기', '누르기', 'teal'], ['다시 켜기', '언제든', 'teal']], note: '🍎 걷다가 자꾸 뜨면 꺼두세요'},
+    {kind: 'stat', tag: '③ 내 습관 따라', title: '켜둘까\n꺼둘까', from: '갑자기 뜬 창에 당황', strike: true, to: '알고 쓰거나 꺼두기', caption: '※ 출처: Apple 지원 (support.apple.com)'},
+    {kind: 'compare', title: '켤까 끌까', cols: [['✅ 켜두면', ['긴 글 쓸 때', '실수로 지웠을 때', '메시지 쓸 때']], ['⛔ 꺼두면', ['걸으며 쓸 때', '운동할 때', '창이 귀찮을 때']]]},
+    {kind: 'check', title: '실행 취소\n체크', items: ['흔들면 실행 취소 창', '실행 취소 누르기', '손쉬운 사용 › 터치', '귀찮으면 끄기'], sub: '📌 저장해두고 가족에게도 알려줘요'},
+    CTA]}
+});
